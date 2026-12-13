@@ -21,15 +21,7 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/emregeyikcioglu/">
-      <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0891B2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn" />
-    </a>
-    <a href="mailto:egeyikcioglu@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-EGEYIKCIOGLU%40GMAIL.COM-EA580C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" />
-    </a>
-    <a href="https://github.com/saxbnemre?tab=repositories">
-      <img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Repositories" />
-    </a>
+    <a href="https://www.linkedin.com/in/emregeyikcioglu/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0891B2?style=for-the-badge&labelColor=0F172A" alt="LinkedIn" /></a>&nbsp;<a href="mailto:egeyikcioglu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EGEYIKCIOGLU%40GMAIL.COM-EA580C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>&nbsp;<a href="https://github.com/saxbnemre?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Repositories" /></a>
   </p>
 
   <p>
