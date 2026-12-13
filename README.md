@@ -2,36 +2,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Emre Geyikçioğlu — Information Systems Engineering Senior | Backend, Full-Stack & Applied AI" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="Emre Geyikçioğlu — Information Systems Engineering | Backend, Full-Stack & Applied AI" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 
-  <br />
+  <br /><br />
 
-  <p>
-    <code>C# / .NET</code> &nbsp;·&nbsp;
-    <code>Java / Spring Boot</code> &nbsp;·&nbsp;
-    <code>TypeScript / React</code> &nbsp;·&nbsp;
-    <code>Kotlin</code> &nbsp;·&nbsp;
-    <code>Python / PyTorch</code>
-  </p>
-
-  <p>
-    I architect and ship production-oriented software end to end — backend APIs, industrial automation services, full-stack web apps, mobile tools, and applied AI pipelines.<br />
-    Fourth-year <strong>Information Systems Engineering</strong> student at <strong>Kocaeli University</strong> · Former R&amp;D Software Engineering Intern at <strong>Enmos</strong> · Daily <strong>Agentic AI</strong> workflow practitioner (<code>Claude Code</code>, <code>Antigravity</code>, <code>Codex</code>).
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/emregeyikcioglu/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0891B2?style=for-the-badge&labelColor=0F172A" alt="LinkedIn" /></a>&nbsp;<a href="mailto:egeyikcioglu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EGEYIKCIOGLU%40GMAIL.COM-EA580C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>&nbsp;<a href="https://github.com/saxbnemre?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Repositories" /></a>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/Flagship%20Projects-5-0891B2?style=flat-square&labelColor=0F172A" alt="Flagship Projects: 5" />
-    <img src="https://img.shields.io/badge/R%26D%20Internship-Enmos-2563EB?style=flat-square&labelColor=0F172A" alt="R&D Internship: Enmos" />
-    <img src="https://img.shields.io/badge/Agentic%20AI-Claude%20%C2%B7%20Antigravity%20%C2%B7%20Codex-EA580C?style=flat-square&labelColor=0F172A" alt="Agentic AI Tools" />
-    <img src="https://img.shields.io/badge/English-C1%20Advanced-059669?style=flat-square&labelColor=0F172A" alt="English C1" />
-    <img src="https://img.shields.io/badge/Location-Kocaeli%2C%20TR-334155?style=flat-square&labelColor=0F172A" alt="Location: Kocaeli, Türkiye" />
-  </p>
+  <a href="https://www.linkedin.com/in/emregeyikcioglu/"><img src="https://img.shields.io/badge/LinkedIn-emregeyikcioglu-21262D?style=flat-square&labelColor=161B22" alt="LinkedIn" /></a>&nbsp;<a href="mailto:egeyikcioglu@gmail.com"><img src="https://img.shields.io/badge/Email-egeyikcioglu%40gmail.com-21262D?style=flat-square&labelColor=161B22" alt="Email" /></a>&nbsp;<a href="https://github.com/saxbnemre?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-21262D?style=flat-square&labelColor=161B22" alt="Repositories" /></a>
 </div>
+
+<br />
+
+### About
+
+Fourth-year **Information Systems Engineering** student at **Kocaeli University** focused on backend and full-stack software development. I build production-oriented web services, industrial automation systems, mobile applications, and applied AI pipelines — and actively use modern **agentic AI workflows** (`Claude Code`, `Antigravity`, `Codex`) across architecture, testing, and delivery.
 
 ---
 

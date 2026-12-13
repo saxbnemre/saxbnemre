@@ -1,131 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" fill="none" role="img" aria-label="Emre Geyikçioğlu — Information Systems Engineering | Backend, Full-Stack &amp; Applied AI">
-  <!-- Sharp-Edged Obsidian Canvas (0px corner radius) -->
-  <rect x="0.5" y="0.5" width="899" height="275" fill="#070B12" stroke="#1E293B" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" fill="none" role="img" aria-label="Emre Geyikçioğlu — Information Systems Engineering | Backend, Full-Stack &amp; Applied AI">
+  <!-- Sharp Matte Obsidian Surface (0px radius, zero clutter) -->
+  <rect x="0.5" y="0.5" width="879" height="195" fill="#0B0E14" stroke="#24292F" stroke-width="1"/>
 
-  <!-- Angular Diagonal Atmospheric Light Slabs (Sharp Geometric Depth) -->
-  <polygon points="480,0 900,0 900,276 340,276" fill="#0C1626"/>
-  <polygon points="590,0 900,0 900,190 480,276" fill="#0E2438" fill-opacity="0.55"/>
-  <polygon points="720,0 900,0 900,140 620,276" fill="#22D3EE" fill-opacity="0.06"/>
-  <polygon points="0,195 290,276 0,276" fill="#FF6B2B" fill-opacity="0.07"/>
+  <!-- Subtle Left Architectural Edge Bar -->
+  <rect x="0" y="0" width="3" height="196" fill="#E6EDF3"/>
 
-  <!-- Architectural Blueprint Grid -->
-  <g stroke="#1E293B" stroke-width="0.75" opacity="0.55">
-    <line x1="0" y1="69" x2="900" y2="69"/>
-    <line x1="0" y1="138" x2="900" y2="138"/>
-    <line x1="0" y1="207" x2="900" y2="207"/>
-    <line x1="150" y1="0" x2="150" y2="276"/>
-    <line x1="300" y1="0" x2="300" y2="276"/>
-    <line x1="450" y1="0" x2="450" y2="276"/>
-    <line x1="600" y1="0" x2="600" y2="276"/>
-    <line x1="750" y1="0" x2="750" y2="276"/>
-  </g>
-
-  <!-- Diagonal Technical Cut Lines -->
-  <g stroke="#22D3EE" stroke-width="1" stroke-opacity="0.16">
-    <line x1="340" y1="276" x2="480" y2="0"/>
-    <line x1="358" y1="276" x2="498" y2="0"/>
-  </g>
-
-  <!-- Sharp Industrial Top Corner Brackets -->
-  <g stroke-width="2.5" fill="none">
-    <!-- Top-Left Cyan Bracket -->
-    <polyline points="1,24 1,1 24,1" stroke="#22D3EE"/>
-    <!-- Top-Right Orange Bracket -->
-    <polyline points="876,1 899,1 899,24" stroke="#FF6B2B"/>
-  </g>
-
-  <!-- Top Eyebrow Micro-Header -->
-  <rect x="40" y="31" width="8" height="8" fill="#FF6B2B"/>
-  <text x="58" y="39" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">
-    SOFTWARE ENGINEERING  //  FULL-STACK &amp; AI  //  @SAXBNEMRE
+  <!-- Top Editorial Metadata Row -->
+  <text x="44" y="42" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8">
+    INFORMATION SYSTEMS ENGINEERING
+  </text>
+  <text x="836" y="42" text-anchor="end" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2">
+    KOCAELİ, TÜRKİYE  ·  @saxbnemre
   </text>
 
-  <!-- Oversized Two-Line High-Contrast Display Name -->
-  <text x="38" y="102" fill="#22D3EE" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">
-    Emre
-  </text>
-  <!-- Angular Orange Slash Accent next to Emre -->
-  <polygon points="192,64 204,64 190,102 178,102" fill="#FF6B2B"/>
-  <polygon points="211,64 219,64 205,102 197,102" fill="#334155"/>
-
-  <text x="38" y="156" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">
-    Geyikçioğlu
-  </text>
-  <!-- Sharp Orange Square Period Accent -->
-  <rect x="342" y="146" width="10" height="10" fill="#FF6B2B"/>
-
-  <!-- Punchy Value Tagline -->
-  <text x="40" y="191" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">
-    Building <tspan fill="#FFFFFF" font-weight="700">production backends</tspan>, full-stack apps &amp; <tspan fill="#FFFFFF" font-weight="700">applied AI systems.</tspan>
+  <!-- Primary Display Name -->
+  <text x="42" y="96" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">
+    Emre Geyikçioğlu
   </text>
 
-  <!-- Sharp-Edged Bottom Live Ticker Strip -->
-  <rect x="40" y="216" width="8" height="8" fill="#22D3EE"/>
-  <rect x="37" y="213" width="14" height="14" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.45"/>
-  <text x="60" y="224" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.6">
-    OPEN TO ROLES  ·  .NET 8/9  ·  SPRING BOOT  ·  TYPESCRIPT  ·  PYTORCH  ·  AGENTIC AI
+  <!-- Clean Role Subtitle -->
+  <text x="44" y="124" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
+    Backend, Full-Stack &amp; Applied AI Developer
   </text>
 
-  <!-- RIGHT CENTERPIECE: Sharp Chamfered Octagonal Geometric "EG" Monogram Emblem -->
-  <g transform="translate(604, 34)">
-    <!-- Outer Technical Octagon Frame -->
-    <path d="M48,0 L176,0 L224,48 L224,148 L176,196 L48,196 L0,148 L0,48 Z" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.24"/>
+  <!-- Hairline Divider -->
+  <line x1="44" y1="148" x2="836" y2="148" stroke="#21262D" stroke-width="1"/>
 
-    <!-- Crosshair Axis Ticks -->
-    <g stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.55">
-      <line x1="112" y1="-8" x2="112" y2="6"/>
-      <line x1="112" y1="190" x2="112" y2="204"/>
-      <line x1="-8" y1="98" x2="6" y2="98"/>
-      <line x1="218" y1="98" x2="232" y2="98"/>
-    </g>
-
-    <!-- Primary Chamfered Steel Shield Plaque -->
-    <path d="M56,14 L168,14 L210,56 L210,140 L168,182 L56,182 L14,140 L14,56 Z" fill="#0B1220" stroke="#22D3EE" stroke-width="2"/>
-    <!-- Inner Recessed Accent Chamfer -->
-    <path d="M62,24 L162,24 L200,62 L200,134 L162,172 L62,172 L24,134 L24,62 Z" fill="#0F192B" stroke="#1E293B" stroke-width="1"/>
-
-    <!-- Sharp Orange Top-Right & Bottom-Left Edge Highlights on Shield -->
-    <polyline points="168,14 210,56" stroke="#FF6B2B" stroke-width="3"/>
-    <polyline points="14,140 56,182" stroke="#FF6B2B" stroke-width="3"/>
-
-    <!-- Bold Pure-Geometry "E" (Electric Cyan #22D3EE) -->
-    <g fill="#22D3EE">
-      <!-- Vertical Stem of E -->
-      <polygon points="50,62 66,62 66,134 50,134"/>
-      <!-- Top Bar of E (chamfered right edge) -->
-      <polygon points="50,62 104,62 96,76 50,76"/>
-      <!-- Middle Bar of E (signal orange accent tip) -->
-      <polygon points="50,91 90,91 84,104 50,104"/>
-      <!-- Bottom Bar of E -->
-      <polygon points="50,120 104,120 104,134 50,134"/>
-    </g>
-    <!-- Orange Accent Cut inside E middle bar -->
-    <polygon points="94,91 104,91 98,104 88,104" fill="#FF6B2B"/>
-
-    <!-- Bold Pure-Geometry "G" (Crisp White #F8FAFC) -->
-    <g fill="#F8FAFC">
-      <!-- Top Bar of G (chamfered top-left) -->
-      <polygon points="122,62 174,62 174,76 128,76 116,88 116,74"/>
-      <!-- Left Vertical Stem of G -->
-      <polygon points="116,74 132,74 132,134 116,134"/>
-      <!-- Bottom Bar of G -->
-      <polygon points="116,120 174,120 174,134 116,134"/>
-      <!-- Right Lower Vertical Stem of G -->
-      <polygon points="158,94 174,94 174,134 158,134"/>
-      <!-- Inner Hook of G -->
-      <polygon points="142,94 174,94 174,107 142,107"/>
-    </g>
-    <!-- Crisp Orange Corner Pip on G Hook -->
-    <rect x="142" y="94" width="10" height="13" fill="#FF6B2B"/>
-
-    <!-- Micro Technical Tag beneath Shield -->
-    <text x="112" y="218" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.8">
-      KOCAELİ · TR // SYS.ENG
-    </text>
-  </g>
-
-  <!-- Full-Width Sharp 3-Segment Angular Bottom Accent Bar -->
-  <polygon points="0,271 380,271 372,276 0,276" fill="#22D3EE"/>
-  <polygon points="384,271 640,271 632,276 376,276" fill="#3B82F6"/>
-  <polygon points="644,271 900,271 900,276 636,276" fill="#FF6B2B"/>
+  <!-- Bottom Restraint Stack & Status Line -->
+  <text x="44" y="173" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4">
+    .NET 8/9  ·  Spring Boot  ·  TypeScript  ·  Kotlin  ·  PyTorch
+  </text>
+  <text x="836" y="173" text-anchor="end" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="0.4">
+    Agentic AI Workflows  ·  English C1
+  </text>
 </svg>
